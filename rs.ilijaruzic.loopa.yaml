@@ -17,15 +17,15 @@ modules:
 
     sources:
       - type: archive
-        url: https://github.com/ilijaruzic/loopa-packages/releases/download/v2.2.8/loopa-flatpak-x86_64.tar.gz
-        sha256: 71e1487fa88cb7a6164ed79f85f77c79d615be91f109739c5e397728eba0dea5
+        url: https://cdn.ilijaruzic.rs/loopa/releases/2.3.0/loopa-flatpak-x86_64.tar.gz
+        sha256: f93ce6d2b85e2b875fa80a7c12fdafcb7dbdcc971a04c6acdaaab8920f9b6c13
         strip-components: 0
         only-arches:
           - x86_64
 
       - type: archive
-        url: https://github.com/ilijaruzic/loopa-packages/releases/download/v2.2.8/loopa-flatpak-aarch64.tar.gz
-        sha256: c1eec2628dec70680195aedc6b6e60832f3150ae591b05d07229f97c694fec1c
+        url: https://cdn.ilijaruzic.rs/loopa/releases/2.3.0/loopa-flatpak-aarch64.tar.gz
+        sha256: e80959b0dd3bb8abafd55f62178fc90a92ab7dd3d4b4305ab388a911b9529a5a
         strip-components: 0
         only-arches:
           - aarch64
